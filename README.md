@@ -4,7 +4,7 @@ SE201 Web Technologies fani bo'yicha semestr yakuniy loyihasi (2-mavzu: Onlayn d
 
 ## Jamoa a'zolari va rollar
 - **Dilafruz Imomaliyeva (Dilafruz0507)** — Team Lead / Backend & Git boshqaruvi
-- **Sevara Abdulazizova (abdulazizovasevara1)** — Frontend / UI
+- **Sevara Abdiazizova (abdiazizovasevara1)** — Frontend / UI
 - **BolivevaS (BolivevaS)** — Backend / Ma'lumotlar bazasi
 - **Hulkar (Hulkar17)** — Frontend / API integratsiya
 

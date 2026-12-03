@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirish — 4-Ladys</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">4-Ladys</div>
+    <nav class="nav-links">
+      <a href="index.html">Katalog</a>
+      <a href="login.html" class="active">Kirish</a>
+      <a href="register.html" class="btn-outline">Ro‘yxatdan o‘tish</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrapper">
+    <form class="auth-card" id="loginForm">
+      <h2>Tizimga kirish</h2>
+      <p class="auth-sub">Hisobingizga kiring va xaridlarni davom ettiring</p>
+
+      <label for="loginEmail">Email</label>
+      <input type="email" id="loginEmail" name="email" placeholder="name@example.com" required />
+
+      <label for="loginPassword">Parol</label>
+      <input type="password" id="loginPassword" name="password" placeholder="Parolingizni kiriting" required />
+
+      <button type="submit" class="btn-primary">Kirish</button>
+      <p class="auth-switch">Hisobingiz yo‘qmi? <a href="register.html">Ro‘yxatdan o‘ting</a></p>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ro‘yxatdan o‘tish — 4-Ladys</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">4-Ladys</div>
+    <nav class="nav-links">
+      <a href="index.html">Katalog</a>
+      <a href="login.html">Kirish</a>
+      <a href="register.html" class="btn-outline active">Ro‘yxatdan o‘tish</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrapper">
+    <form class="auth-card" id="registerForm">
+      <h2>Ro‘yxatdan o‘tish</h2>
+      <p class="auth-sub">4-Ladys do‘konida yangi hisob yarating</p>
+
+      <label for="regName">Ism-familiya</label>
+      <input type="text" id="regName" name="name" placeholder="Ismingizni kiriting" required />
+
+      <label for="regEmail">Email</label>
+      <input type="email" id="regEmail" name="email" placeholder="name@example.com" required />
+
+      <label for="regPassword">Parol</label>
+      <input type="password" id="regPassword" name="password" placeholder="Kamida 6 ta belgi" required />
+
+      <button type="submit" class="btn-primary">Ro‘yxatdan o‘tish</button>
+      <p class="auth-switch">Akkauntingiz bormi? <a href="login.html">Tizimga kiring</a></p>
+    </form>
+  </main>
+</body>
+</html>

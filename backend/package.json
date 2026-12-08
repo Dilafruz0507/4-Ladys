@@ -1,0 +1,21 @@
+﻿{
+    "name":  "backend",
+    "version":  "1.0.0",
+    "description":  "1. Kutubxonalarni o\u0027rnating: `pip install flask flask-cors`\r 2. Serverni ishga tushiring: `python app.py`",
+    "main":  "index.js",
+    "scripts":  {
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+                    "start":  "node index.js"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "commonjs",
+    "dependencies":  {
+                         "bcryptjs":  "^3.0.3",
+                         "dotenv":  "^18.0.10",
+                         "express":  "^5.3.0"
+                     }
+}
